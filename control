@@ -1,0 +1,9 @@
+Package: com.silly.turbocore
+Name: TurboCORE
+Version: 0.1.0
+Architecture: iphoneos-arm64
+Description: Experimental bounded image lookup optimization
+Maintainer: silly-oficial
+Author: silly-oficial
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
